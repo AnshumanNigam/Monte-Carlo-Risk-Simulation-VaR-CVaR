@@ -15,7 +15,7 @@ Analyze distribution of terminal portfolio value
 
 ### Portfolio Composition
 
-The portfolio includes diversified global assets spanning major market risk factors:
+The portfolio includes diversified global assets spanning major market risk factors:/n
 SPY — broad U.S. equity market exposure
 NVDA — high-growth technology
 JPM — financial sector cyclicality
