@@ -15,13 +15,15 @@ Analyze distribution of terminal portfolio value
 
 ### Portfolio Composition
 
-The portfolio includes diversified global assets spanning major market risk factors:/n
-SPY — broad U.S. equity market exposure
-NVDA — high-growth technology
-JPM — financial sector cyclicality
-XOM — energy/commodity cycle
-GLD — safe-haven hedge
-AAPL, MSFT — large-cap technology stability
+The portfolio includes diversified global assets spanning major market risk factors:
+
+- **SPY** — broad U.S. equity market exposure  
+- **NVDA** — high-growth technology  
+- **JPM** — financial sector cyclicality  
+- **XOM** — energy/commodity cycle  
+- **GLD** — safe-haven hedge  
+- **AAPL, MSFT** — large-cap technology stability
+
 
 This selection captures market beta, sector rotation, and defensive diversification.
 
